@@ -1,0 +1,8 @@
+<resources>
+    <style name="SkyTheme" parent="android:style/Theme.Holo.NoActionBar.Fullscreen">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">#09182b</item>
+        <item name="android:colorBackground">#09182b</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>
